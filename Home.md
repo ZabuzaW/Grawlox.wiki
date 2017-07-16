@@ -12,7 +12,7 @@ The list of swearwords must contain exactly one word per line. Comments can be m
 As words will be converted to lower case and special characters as well as *leetspeak* will get removed, it is not necessary to add words like *'foo'*, *'Foo'*, *'f0o'* multiple times.
 
 # Methods
-Grawlox offers the following methods
+Grawlox offers the following methods:
 * **isProfane(String)** - Whether the given input is profane, i.e. if it contains swearwords
 * **detect(String)** - Detects and returns all swearwords found in the given input
 * **filter(String)** and **filter(String, char)** - Filters the given input by censoring all detected swearwords with a substitue
