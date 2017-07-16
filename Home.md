@@ -1,6 +1,6 @@
 # Getting started
 * Integrate **Grawlox** into your project.
-* Prepare the list of words to blacklist, by default located in **swearwords.txt**
+* Prepare the list of words that should be blacklisted, by default located in **swearwords.txt**
 * Create an instance of Grawlox by using a factory method, for example **Grawlox#createFromDefault**
  * Take a look into **GrawloxExample.java** for more usage hints (in the example swearwords are *foo* and *bar*).
 
