@@ -7,7 +7,9 @@
 ![GrawloxSample]( http://i.imgur.com/v17g8Oz.jpg)
 
 # Blacklist - Format
-The list of swearwords must contain exactly one word per line. Comments can be made by starting a line with *#*. As words will be converted to lower case and special characters as well as *leetspeak* will get removed, it is unnecessary to add words like *'foo'*, *'Foo'*, *'f0o'* multiple times.
+The list of swearwords must contain exactly one word per line. Comments can be made by starting a line with *#*.
+
+As words will be converted to lower case and special characters as well as *leetspeak* will get removed, it is not necessary to add words like *'foo'*, *'Foo'*, *'f0o'* multiple times.
 
 # Methods
 Grawlox offers the following methods
